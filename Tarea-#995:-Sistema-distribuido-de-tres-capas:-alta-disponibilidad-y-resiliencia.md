@@ -12,7 +12,7 @@ Objetivos: **resiliencia, alta disponibilidad y escalabilidad.**
 
 ## 2. Arquitectura
 
-<img width="3280" height="900" alt="Distribución de tres niveles" src="https://github.com/user-attachments/assets/2ab10307-5594-4906-a26a-3539715162e7" />
+![Distribucion de tres niveles](https://github.com/user-attachments/assets/edce06a5-2015-4d82-b4c6-2c92b890f31a)
 
 > **Nota:** el diagrama muestra la arquitectura de tres capas del repositorio base. Las mejoras de este trabajo (HAProxy de base de datos `db-lb`, MongoDB como replica set de 3 nodos y Redis con réplica y 3 Sentinels) se describen en la sección 3 y en la tabla de componentes.
 
