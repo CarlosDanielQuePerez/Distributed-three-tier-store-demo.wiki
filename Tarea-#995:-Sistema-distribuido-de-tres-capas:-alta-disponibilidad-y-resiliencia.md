@@ -12,20 +12,9 @@ Objetivos: **resiliencia, alta disponibilidad y escalabilidad.**
 
 ## 2. Arquitectura
 
-```mermaid
-flowchart TD
-  U[Navegador o cliente] --> E[presentation-entry<br/>HAProxy puerto 80]
-  E --> V1{{IP virtual 172.30.0.250}}
-  V1 --> L1[presentation-lb master y backup<br/>HAProxy + Keepalived]
-  L1 --> W[web1 · web2 · web3<br/>Nginx]
-  W --> V2{{IP virtual 172.31.0.250}}
-  V2 --> L2[application-lb master y backup<br/>HAProxy + Keepalived]
-  L2 --> A[app1 · app2 · app3<br/>API Node.js :8080]
-  A --> R[(Redis + réplica<br/>3 Sentinels)]
-  A --> M[(MongoDB rs0<br/>3 nodos)]
-  A --> D[db-lb<br/>HAProxy TCP]
-  D --> G[(Galera<br/>galera1 · galera2 · galera3)]
-```
+<img width="3280" height="900" alt="Distribución de tres niveles" src="https://github.com/user-attachments/assets/2ab10307-5594-4906-a26a-3539715162e7" />
+
+> **Nota:** el diagrama muestra la arquitectura de tres capas del repositorio base. Las mejoras de este trabajo (HAProxy de base de datos `db-lb`, MongoDB como replica set de 3 nodos y Redis con réplica y 3 Sentinels) se describen en la sección 3 y en la tabla de componentes.
 
 | Capa | Componentes | Función |
 |---|---|---|
