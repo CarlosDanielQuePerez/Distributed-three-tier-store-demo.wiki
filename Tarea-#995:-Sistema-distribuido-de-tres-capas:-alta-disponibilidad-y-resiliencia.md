@@ -172,9 +172,3 @@ Por las plantillas, los servicios se revisan cada 10 min, reintentan cada 2 min 
 - La etiqueta `galera1` del encabezado `x-request-trace` está fija en el código de la API y no indica el nodo real que respondió.
 - Todo corre en un solo equipo, por lo que los resultados reflejan sus recursos, no el diseño.
 - Pendiente: pruebas de rendimiento del sistema final, vigilancia de Nagios ampliada, y repetir el failover de Redis en un entorno con reloj estable.
-
-## 8. Contenido del repositorio
-
-`docker-compose.yml` · `.env.example` · `haproxy/` · `keepalived/` · `application/` · `web/` · `database/` · `mongo/` · `redis/` · `nagios/` · `pruebas/` (resultados originales) · `levantar.sh` · `encender.sh` · `apagar.sh` · `estado.py`
-
-> `pruebas/failover-intento1` conserva una corrida anterior en la que el `restart` de Keepalived causó el bucle descrito en 5.9.
