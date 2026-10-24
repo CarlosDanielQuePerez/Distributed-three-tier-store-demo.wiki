@@ -1,6 +1,7 @@
 # Sistema distribuido de tres capas: alta disponibilidad y resiliencia
 
 **Tarea #995 · Sistemas Distribuidos · Universidad del Caribe**
+
 **Integrantes:** Carlos Daniel Que Pérez, Gael Alberto Navarrete Pacheco
 
 ## 1. Resumen
