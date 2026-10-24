@@ -2,7 +2,6 @@
 
 **Tarea #995 · Sistemas Distribuidos · Universidad del Caribe**
 **Integrantes:** Carlos Daniel Que Pérez, Gael Alberto Navarrete Pacheco
-**Repositorio base:** [tuxtter/distributedsystems](https://github.com/tuxtter/distributedsystems)
 
 ## 1. Resumen
 
